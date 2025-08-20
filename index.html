@@ -4,28 +4,36 @@
 <head>
     <meta charset="UTF-8">
     <meta name="viewport" content="width=device-width, initial-scale=1.0">
-    <link rel="stylesheet" href="style.css">
-    <link rel="stylesheet" href="utility.css">
-    <title>Document</title>
+    <link rel="stylesheet" href="css/style.css">
+    <link rel="stylesheet" href="css/utility.css">
+    <title>Spotify - Web Player: Music for everyone</title>
 </head>
 
 <body>
     <div class="container flex bg-black">
-        <div class="left"> 
+        <div class="left">
+            <img class="invert close" src="img/close.svg" alt="">
             <div class="home bg-grey rounded m-1 p-1">
-                <div class="logo"><img class="invert" src="logo.svg" alt=""></div>
+                <div class="logo">
+                    <img width="120px" class="invert" src="img/logo.svg" alt="">
+                </div>
                 <ul>
-                    <li><img class="invert" src="home.svg" alt="Home">Home</li>
-                    <li><img class="invert" src="search.svg" alt="Search">Search</li>
+                    <li><img class="invert" src="img/home.svg" alt="Home">Home</li>
+                    <li><img class="invert" src="img/search.svg" alt="Search">Search</li>
                 </ul>
             </div>
 
             <div class="library bg-grey m-1 rounded p-1">
                 <div class="heading">
-                    <img class="invert" src="playlist-add-svgrepo-com.svg" alt="">
+                    <img class="invert" src="img/playlist-add-svgrepo-com.svg" alt="">
                     <h2>
                         Your Library
                     </h2>
+                </div>
+                <div class="songList">
+                    <ul>
+
+                    </ul>
                 </div>
 
                 <div class="footer">
@@ -40,36 +48,69 @@
 
 
         </div>
-        <div class="right bg-grey rounded p-1">
+        <div class="right bg-grey rounded">
             <div class="header">
                 <div class="nav">
-                    <svg viewBox="0 0 1024 1024" width="16" class="icon" version="1.1"
-                        xmlns="http://www.w3.org/2000/svg" fill="#ffffff">
-                        <g id="SVGRepo_bgCarrier" stroke-width="0"></g>
-                        <g id="SVGRepo_tracerCarrier" stroke-linecap="round" stroke-linejoin="round"></g>
-                        <g id="SVGRepo_iconCarrier">
-                            <path d="M768 903.232l-50.432 56.768L256 512l461.568-448 50.432 56.768L364.928 512z"
-                                fill="#ffffff"></path>
-                        </g>
-                    </svg>
+                    <div class="hamburgerContainer">
+                        <img class="invert hamburger" src="img/hamburger.svg" alt="">
+                        <svg viewBox="0 0 1024 1024" width="16" class="icon" version="1.1"
+                            xmlns="http://www.w3.org/2000/svg" fill="#ffffff">
+                            <g id="SVGRepo_bgCarrier" stroke-width="0"></g>
+                            <g id="SVGRepo_tracerCarrier" stroke-linecap="round" stroke-linejoin="round"></g>
+                            <g id="SVGRepo_iconCarrier">
+                                <path d="M768 903.232l-50.432 56.768L256 512l461.568-448 50.432 56.768L364.928 512z"
+                                    fill="#ffffff"></path>
+                            </g>
+                        </svg>
 
-                    <svg viewBox="0 0 1024 1024" width="16" class="icon" version="1.1"
-                        xmlns="http://www.w3.org/2000/svg" fill="#000000">
-                        <g id="SVGRepo_bgCarrier" stroke-width="0"></g>
-                        <g id="SVGRepo_tracerCarrier" stroke-linecap="round" stroke-linejoin="round"></g>
-                        <g id="SVGRepo_iconCarrier">
-                            <path d="M256 120.768L306.432 64 768 512l-461.568 448L256 903.232 659.072 512z"
-                                fill="#ffffff"></path>
-                        </g>
-                    </svg>
+                        <svg viewBox="0 0 1024 1024" width="16" class="icon" version="1.1"
+                            xmlns="http://www.w3.org/2000/svg" fill="#000000">
+                            <g id="SVGRepo_bgCarrier" stroke-width="0"></g>
+                            <g id="SVGRepo_tracerCarrier" stroke-linecap="round" stroke-linejoin="round"></g>
+                            <g id="SVGRepo_iconCarrier">
+                                <path d="M256 120.768L306.432 64 768 512l-461.568 448L256 903.232 659.072 512z"
+                                    fill="#ffffff"></path>
+                            </g>
+                        </svg>
+                    </div>
                 </div>
                 <div class="buttons">
-                    <button>Signup</button>
-                    <button>Log In</button>
+                    <button class="signupbtn">Sign Up</button>
+                    <button class="loginbtn">Log In</button>
+                </div>
+            </div>
+            <div class="spotifyPlaylists">
+                <h1>Spotify Playlists</h1>
+                <div class="cardContainer">
+                </div>
+                <div class="playbar">
+                    <div class="seekbar">
+                        <div class="circle">
+
+                        </div>
+                    </div>
+                    <div class="abovebar">
+                        <div class="songinfo"></div>
+                        <div class="songbuttons">
+                            <img id="previous" src="img/prevsong.svg" alt="">
+                            <img id="play" src="img/play.svg" alt="">
+                            <img id="next" src="img/nextsong.svg" alt="">
+                        </div>
+                        <div class="timevol">
+                            <div class="songtime"></div>
+                            <div class="volume">
+                                <img src="img/volume.svg" alt="">
+                                <div class="range">
+                                    <input type="range" name="volume" id="">
+                                </div>
+                            </div>
+                        </div>
+                    </div>
                 </div>
             </div>
         </div>
     </div>
 </body>
+<script src="JS/script.js"></script>
 
 </html>
